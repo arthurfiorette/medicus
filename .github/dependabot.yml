@@ -17,7 +17,7 @@ updates:
     open-pull-requests-limit: 100
     groups:
       biome:
-        patterns: ["@biomejs/*", "@arthurfiorette/biomejs-config"]
+        patterns: ['@biomejs/*', '@arthurfiorette/biomejs-config']
       npm-patch:
         update-types: [patch]
 
